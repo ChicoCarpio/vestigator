@@ -1,7 +1,7 @@
 # Licencia de Código Fuente y Modelos de Mini Cookies (LCFM)
 
-Versión 1.2, 2026-12-09 (reemplaza a la versión 1.1, de 2026-11-15, que a su vez reemplazó a la
-versión 1.0, «Licencia de Código Fuente de Mini Cookies», de 2026-11-02)
+Versión 1.3, 2026-12-11 (reemplaza a la versión 1.2, de 2026-12-09; antes hubo la 1.1, de
+2026-11-15, y la 1.0, «Licencia de Código Fuente de Mini Cookies», de 2026-11-02)
 
 Copyright © 2026 Daniels Torres Solano. Todos los derechos reservados.
 
@@ -16,9 +16,12 @@ Sitio web: https://www.minicookies.net
 > parts of it, redistribute it, build modified versions for other products, or use it in
 > other products or services (free or paid, public or internal), without written permission
 > from the copyright holder. Mini Cookies' own AI models (Custos, Librarius, Versus, Vestigator,
-> Restitutor and any later ones, the "Models") may only be used through the tools on the site: you may not copy them for other
+> Restitutor, Dispositor and any later ones, the "Models") may only be used through the tools on the site: you may not copy them for other
 > uses, redistribute, modify, retrain or use them to train other models (section 13). The site's
-> texts, guides, images and designs may not be used to train AI systems (section 14). Using the
+> texts, guides, images and designs may not be used to train AI systems (section 14). Some Models
+> are also published in public GitHub repositories: GitHub's Terms of Service let its users view
+> and fork them within GitHub, and let GitHub and its affiliates use that content, including to
+> train their own AI models; those licenses are the only exceptions (section 13.7). Using the
 > tools on https://www.minicookies.net is free for everyone, including
 > commercial use. To ask for a reuse license, use https://www.minicookies.net/contacto.
 
@@ -41,8 +44,9 @@ Esta licencia se aplica a todo el contenido de este repositorio que es obra orig
 titular: el código fuente, su documentación técnica (que la Ley N.º 6683
 considera parte del programa de cómputo), los textos de las páginas y de las
 guías, y las imágenes y diseños propios, y los modelos de inteligencia artificial propios
-(Custos, Librarius, Versus y los que el titular publique después): los archivos de
-`assets/modelos/` y cualquier copia de ellos, con su arquitectura, sus pesos o parámetros,
+(Custos, Librarius, Versus, Vestigator, Restitutor, Dispositor y los que el titular publique
+después): los archivos de `assets/modelos/`, los de los repositorios públicos de cada Modelo
+(sección 13.7) y cualquier copia de ellos, con su arquitectura, sus pesos o parámetros,
 sus alfabetos y los datos de autor que llevan dentro.
 
 Estas condiciones son además condiciones de uso del repositorio y del sitio.
@@ -110,8 +114,9 @@ Hace falta una licencia expresa y por escrito del titular para:
 La obligación de pedir autorización se aplica sin importar que el proyecto receptor sea
 gratuito, educativo, privado, empresarial o comercial.
 
-La función «fork» de GitHub y la clonación del repositorio quedan permitidas solo en la
-medida necesaria para los usos de la sección 4. Una copia hecha así no concede ningún
+Los Términos de Servicio de GitHub permiten a sus usuarios ver y bifurcar («fork») este
+repositorio dentro de GitHub (sección 13.7). Fuera de eso, la bifurcación y la clonación
+quedan permitidas solo para los usos de la sección 4. Una copia hecha así no concede ningún
 derecho de reutilización.
 
 ## 6. Autoría y atribución
@@ -216,7 +221,7 @@ https://www.minicookies.net/contacto
 
 ## 13. Modelos de inteligencia artificial propios
 
-**13.1 Qué son.** Custos, Librarius, Versus, Vestigator y Restitutor, y los demás modelos de
+**13.1 Qué son.** Custos, Librarius, Versus, Vestigator, Restitutor y Dispositor, y los demás modelos de
 inteligencia artificial propios que el titular publique en `assets/modelos/` o en cualquier
 otro lugar (en adelante, «los Modelos»), fueron diseñados y entrenados por el titular. El titular los protege como programas de cómputo y producciones
 intelectuales conforme a la Ley N.º 6683. Además, las
@@ -257,6 +262,23 @@ procesado. El inciso e) de 13.3 solo impide usar esas salidas para construir otr
 indican dentro de cada archivo y en `creditos.html`. Esos materiales conservan sus
 licencias; esta licencia no reclama derechos sobre ellos.
 
+**13.7 Copias en GitHub.** El titular publica algunos Modelos, además de en el sitio, en
+repositorios públicos de GitHub (github.com/ChicoCarpio). Al hacerlo concede a GitHub, Inc.,
+a sus afiliadas y a los usuarios de GitHub las licencias que los Términos de Servicio de
+GitHub exigen para el contenido público: entre ellas, que los usuarios vean el repositorio y
+lo bifurquen («fork») dentro de GitHub, y que GitHub y sus afiliadas usen ese contenido para
+prestar y mejorar su servicio y para entrenar sus propios modelos de inteligencia
+artificial. Esas licencias son las únicas excepciones a las secciones 13.3 y 14, solo a favor
+de quienes las reciben de esos Términos y solo dentro de su alcance. Además:
+
+a) Una bifurcación debe conservar este archivo y los datos de autor y licencia escritos
+dentro de cada Modelo.
+b) Clonar o descargar el repositorio se permite para los usos de la sección 4 y para
+inspeccionar los Modelos: leer sus datos de autor y su licencia, ver su estructura y
+comprobar su huella SHA-256. No autoriza ninguno de los usos de la sección 13.3; en
+particular, no autoriza ejecutar los Modelos fuera de las herramientas del sitio ni
+copiarlos fuera de GitHub para otro uso.
+
 ## 14. Uso de Mini Cookies para entrenar inteligencia artificial
 
 Salvo autorización expresa y por escrito del titular, no se permite reproducir, extraer ni
@@ -269,11 +291,13 @@ o evaluar modelos de inteligencia artificial. Este permiso no se extiende a los 
 de terceros. La reserva de este párrafo sobre los Modelos y los textos se expresa también de
 forma legible por máquinas en el archivo `robots.txt` del sitio. No impide que los
 buscadores indexen el sitio ni que una persona use un asistente de inteligencia artificial
-para consultar o resumir una página para su propio uso.
+para consultar o resumir una página para su propio uso. Esta sección no limita las
+licencias que la sección 13.7 reconoce a GitHub, Inc. y a sus afiliadas sobre lo que el
+titular publica en repositorios públicos de GitHub.
 
-Los usos hechos conforme a las versiones 1.0 y 1.1 de esta licencia mientras estuvieron
+Los usos hechos conforme a las versiones 1.0, 1.1 y 1.2 de esta licencia mientras estuvieron
 vigentes no se ven afectados.
 
 ---
 
-Fin de la Licencia de Código Fuente y Modelos de Mini Cookies (LCFM) 1.2
+Fin de la Licencia de Código Fuente y Modelos de Mini Cookies (LCFM) 1.3
