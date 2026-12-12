@@ -35,6 +35,10 @@ En el sitio actúa solo en el [lector de códigos](https://www.minicookies.net/h
 ## Licencia
 [Licencia de Código Fuente y Modelos de Mini Cookies 1.2](LICENSE.md). El código se puede leer y estudiar; **el modelo solo se puede usar dentro de las herramientas de minicookies.net**: no se permite copiarlo para otro uso, redistribuirlo, modificarlo, reentrenarlo ni usarlo para entrenar otros modelos sin permiso escrito. Para pedir un permiso: [minicookies.net/contacto](https://www.minicookies.net/contacto).
 
+La licencia es la misma del sitio; sus menciones a `vendor/` y `creditos.html` se refieren al repositorio [MiniCookies-Home](https://github.com/ChicoCarpio/MiniCookies-Home) y a los [créditos del sitio](https://www.minicookies.net/creditos). Este repositorio no incluye código de terceros: las librerías que usa (PyTorch, ONNX y otras) se instalan aparte, cada una con su licencia.
+
+Este repositorio no acepta contribuciones: los *pull requests* se cierran sin revisarlos. Para avisar de un error o pedir un permiso: [minicookies.net/contacto](https://www.minicookies.net/contacto).
+
 © 2026 Daniels Torres Solano (Mini Cookies). Todos los derechos reservados.
 
 ---
@@ -44,4 +48,6 @@ En el sitio actúa solo en el [lector de códigos](https://www.minicookies.net/h
 
 - MobileNetV3-Small-style network in grayscale with a small FPN, 971,273 parameters, trained from scratch on private photos (not published) and generated QR codes.
 - Finds 99.9 % of the QR codes in 838 test photos (corner error 1.5 % of the side). On photos the code reader could not read: degraded test photos 17.2 % → **56.0 %** read (Vestigator alone vs. Vestigator + Restitutor); real unreadable photos 0.50 % → **0.90 %**; no false reads.
-- License: [Mini Cookies Source Code and Models License 1.2](LICENSE.md) (source-available; the model may only be used inside the tools of minicookies.net).
+- License: [Mini Cookies Source Code and Models License 1.2](LICENSE.md) (source-available, not open source). The code may be read and studied; the model may only be used inside the tools of minicookies.net: without written permission you may not copy it for other uses, redistribute, modify or retrain it, or use it to train other models. The Spanish text of the license prevails.
+- The license is the same as the site's; its references to `vendor/` and `creditos.html` point to the [MiniCookies-Home](https://github.com/ChicoCarpio/MiniCookies-Home) repository and the [site credits](https://www.minicookies.net/en/creditos). This repository includes no third-party code: the libraries it uses (PyTorch, ONNX and others) are installed separately, each under its own license.
+- This repository does not accept contributions: pull requests are closed without review. To report a bug or ask for a permission: [minicookies.net/contacto](https://www.minicookies.net/en/contacto).
