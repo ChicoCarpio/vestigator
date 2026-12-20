@@ -6,7 +6,7 @@ En el sitio actúa solo en el [lector de códigos](https://www.minicookies.net/h
 
 | Versión | Publicada | Archivo | SHA-256 |
 |---|---|---|---|
-| **Vestigator Phone V1** | 2026-11-28 | [`modelo/vestigator-phone-v1.onnx`](modelo/vestigator-phone-v1.onnx) (3,9 MB) | `8d5d88c34ccbdbaaae6a60f3bc30ba9eba719392a6d0df3c3db89ccca325769e` |
+| **Vestigator Phone V1** | 2026-11-28 | [`modelo/vestigator-phone-v1.onnx`](modelo/vestigator-phone-v1.onnx) (3,9 MB) | `aee28f5e02ce44aba3523aa43b9c86b6fcffcef40ccc12452cbddebda191e42d` |
 
 ## Cómo es
 - **Arquitectura:** red tipo MobileNetV3-Small en grises con una FPN chica, salida cada 4 píxeles; 971.273 parámetros, entrenada desde cero, sin pesos de terceros.
